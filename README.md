@@ -1,7 +1,7 @@
 # Felpudo e Fofuxa - Flappy Bird
 ## [!IMPORTANT] Unity Version: 6000.3.7f1
 >  Digital games students Brenda Santos Pinheiro and Thiago Fontes Lopes, from UNEB, set out to create a 3-level minigame for their Game Programming course.
-> [Game demonstration Video](https://youtu.be/c2Tsbh7O034) and [Play Unity Link.](https://play.unity.com/en/games/8d7c3c29-7f87-4ad2-bd6b-c23821a15742/build)
+> [Game demonstration Video](https://youtu.be/c2Tsbh7O034) and [Play Unity Link.](https://play.unity.com/en/games/06cab1de-88c5-456a-bbbd-933a67a1eb2e/felpudos-story)
 
 ![Boss](Assets/FlappyBird/Midia/BOSS.gif)
 
